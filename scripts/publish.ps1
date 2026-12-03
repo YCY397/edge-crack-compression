@@ -48,8 +48,9 @@ if (git status --porcelain) {
     git commit -m "Initialize edge crack compression project"
 }
 
-$ExistingRemote = git remote get-url origin 2>$null
-if ($LASTEXITCODE -ne 0) {
+$Remotes = @(git remote)
+$HasOrigin = $Remotes -contains "origin"
+if (-not $HasOrigin) {
     & $GhCommand repo create $RepositoryName `
         --source . `
         --remote origin `
