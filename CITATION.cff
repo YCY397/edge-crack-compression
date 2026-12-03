@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the associated article."
+title: "Collaborative compression framework for edge-deployed infrastructure crack segmentation"
+type: article
+authors:
+  - family-names: Liang
+    given-names: Jia
+  - family-names: Yang
+    given-names: Chuanyu
+  - family-names: Wang
+    given-names: Xiaowei
+  - family-names: Liu
+    given-names: Qi
+  - family-names: Gu
+    given-names: Xingyu
+  - family-names: Sun
+    given-names: Chao
+journal: "Engineering Applications of Artificial Intelligence"
+volume: 182
+start: 116151
+year: 2026
+date-released: 2026-09-01
+doi: "10.1016/j.engappai.2026.116151"
+url: "https://doi.org/10.1016/j.engappai.2026.116151"
+keywords:
+  - infrastructure crack segmentation
+  - lightweight model
+  - structured pruning
+  - quantization
+  - edge deployment
